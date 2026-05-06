@@ -7,11 +7,12 @@
 ## Objective
 Analyze ATM withdrawal and digital card transaction patterns across Indian public and private banks to identify seasonal payment behavior and digital adoption trends.
 
-## Key Findings
+## Key Insights
 - ~10% spike in ATM cash withdrawals during Diwali festival season
 - Peak digital card spending observed in December (Christmas season)
 - Private banks show higher digital transaction adoption compared to public banks
-- Clear seasonal shift toward digital payments visible across the analysis period
+- Public banks lead ATM withdrawals while private banks drive digital adoption
+- Card spending is closing the gap with ATM withdrawals, indicating India's ongoing shift to digital payments
 
 ## Process
 - Cleaned and standardized raw data by handling duplicates, missing values, and inconsistent date formats
